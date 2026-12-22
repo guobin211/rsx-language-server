@@ -9,19 +9,19 @@ importers:
   .:
     dependencies:
       '@volar/language-core':
-        specifier: ^2.4.27
+        specifier: ~2.4.27
         version: 2.4.27
       '@volar/language-server':
-        specifier: ^2.4.27
+        specifier: ~2.4.27
         version: 2.4.27
       '@volar/language-service':
-        specifier: ^2.4.27
+        specifier: ~2.4.27
         version: 2.4.27
       '@volar/typescript':
         specifier: ~2.4.27
         version: 2.4.27
       '@volar/vscode':
-        specifier: ^2.4.27
+        specifier: ~2.4.27
         version: 2.4.27
       fast-glob:
         specifier: ^3.3.3

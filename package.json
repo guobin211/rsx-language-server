@@ -3,11 +3,11 @@
         "rsx-language-server": "bin/rsx-language-server.js"
     },
     "dependencies": {
-        "@volar/language-core": "^2.4.27",
-        "@volar/language-server": "^2.4.27",
-        "@volar/language-service": "^2.4.27",
+        "@volar/language-core": "~2.4.27",
+        "@volar/language-server": "~2.4.27",
+        "@volar/language-service": "~2.4.27",
         "@volar/typescript": "~2.4.27",
-        "@volar/vscode": "^2.4.27",
+        "@volar/vscode": "~2.4.27",
         "fast-glob": "^3.3.3",
         "tree-sitter-rsx": "^0.2.0",
         "typescript": "^5.9.3",
